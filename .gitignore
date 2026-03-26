@@ -1,0 +1,64 @@
+# ========================
+# Python / Flask / Django
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Flask
+instance/
+flask_session/
+
+# Django
+local_settings.py
+db.sqlite3
+staticfiles/
+mediafiles/
+
+# ========================
+# Node.js / React / Vite
+# ========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+# ========================
+# PostgreSQL
+# ========================
+*.dump
+*.sql
+backups/
+
+# ========================
+# Security
+# ========================
+*.pem
+*.key
+*.crt
+secret_key.txt
+
+# ========================
+# IDE / OS
+# ========================
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
